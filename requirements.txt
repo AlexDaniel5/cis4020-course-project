@@ -3,5 +3,4 @@ pandas
 numpy
 xlrd
 scikit-learn
-matplotlib
 ipykernel
