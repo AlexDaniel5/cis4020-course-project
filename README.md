@@ -4,13 +4,13 @@ CIS4020 course project. Can a client's credit limit, demographics and six months
 
 ## Results
 
-| | Value |
-|---|---|
-| Primary metric | Average precision (AP) on a held-out 20% test set, target AP ≥ 0.45 (set before modelling) |
-| Constant-score baseline | AP 0.221 |
-| Logistic regression (5-fold CV) | AP 0.544 |
-| Random forest (5-fold CV, selected) | AP 0.560 |
-| Random forest (test set, n = 5,993) | **AP 0.552**, ROC-AUC 0.773, precision 0.500, recall 0.579 at threshold 0.2451 |
+|                                     | Value                                                                                       |
+| ----------------------------------- | ------------------------------------------------------------------------------------------- |
+| Primary metric                      | Average precision (AP) on a held-out 20% test set, target AP ≥ 0.45 (set before modelling) |
+| Constant-score baseline             | AP 0.221                                                                                    |
+| Logistic regression (5-fold CV)     | AP 0.544                                                                                    |
+| Random forest (5-fold CV, selected) | AP 0.560                                                                                    |
+| Random forest (test set, n = 5,993) | **AP 0.552**, ROC-AUC 0.773, precision 0.500, recall 0.579 at threshold 0.2451        |
 
 The random forest met the target. Its lead over logistic regression in cross-validation (0.0158 AP) is about the size of the fold-to-fold variation, so the two models are roughly tied. The notebook and the report also cover error rates by sex and age group, limitations and ethics.
 
@@ -22,14 +22,14 @@ The spreadsheet (`default of credit card clients.xls`) and its ZIP are included 
 
 ## Repository contents
 
-| Path | Contents |
-|---|---|
-| `proposal.ipynb` | The full pipeline: problem framing, data understanding, cleaning, EDA, feature engineering, modelling, threshold selection, test evaluation and error analysis |
-| `requirements.txt` | Python dependencies |
-| `default of credit card clients.xls`, `default_of_credit_card_clients.zip` | The raw dataset |
-| `figures/` | Figures exported from the notebook and used in the report |
-| `CIS4020 - Course Project.pdf` | The assignment brief |
-| `CIS4020_Proposal_Daniel_Levesque_Scafetta_Verma.pdf` | The project proposal |
+| Path                                                                           | Contents                                                                                                                                                       |
+| ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `proposal.ipynb`                                                             | The full pipeline: problem framing, data understanding, cleaning, EDA, feature engineering, modelling, threshold selection, test evaluation and error analysis |
+| `requirements.txt`                                                           | Python dependencies                                                                                                                                            |
+| `default of credit card clients.xls`, `default_of_credit_card_clients.zip` | The raw dataset                                                                                                                                                |
+| `figures/`                                                                   | Figures exported from the notebook and used in the report                                                                                                      |
+| `CIS4020 - Course Project.pdf`                                               | The assignment brief                                                                                                                                           |
+| `CIS4020_Proposal_Daniel_Levesque_Scafetta_Verma.pdf`                        | The project proposal                                                                                                                                           |
 
 ## How to reproduce
 
@@ -67,13 +67,13 @@ jupyter nbconvert --to notebook --execute proposal.ipynb --output executed.ipynb
 
 ## Team
 
-| Member | Contribution |
-|---|---|
-| Luc Levesque | Data audit and cleaning, train/test split and leakage check |
-| Alexander Daniel | Exploratory data analysis and visualisation; final review |
-| Matthew Scafetta | Feature engineering, model comparison and threshold selection |
-| Mukul Verma | Evaluation, error analysis, ethics and limitations, report assembly |
+| Member           | Contribution                                                        |
+| ---------------- | ------------------------------------------------------------------- |
+| Luc Levesque     | Data audit and cleaning, train/test split and leakage check         |
+| Alexander Daniel | Exploratory data analysis and visualisation; final review           |
+| Matthew Scafetta | Feature engineering, model comparison and threshold selection       |
+| Mukul Verma      | Evaluation, error analysis, ethics and limitations, report assembly |
 
 ## AI use
 
-ChatGPT helped draft the modelling code and explanations. Claude (Anthropic) reviewed the notebook against its outputs, corrected the notebook text, helped finalise the report and wrote this README. See the AI disclosures in the notebook and the report.
+Generative AI was used as a supplementary resource to assist with drafting modelling code and explanations, executing and reviewing the notebook, verifying that model selection and threshold tuning used training data only, checking reported results against notebook outputs, and refining the report based on the final notebook results. All methods, code, analysis, and conclusions were reviewed and understood by the team.
